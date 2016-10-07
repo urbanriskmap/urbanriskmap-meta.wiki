@@ -1,4 +1,5 @@
 ## Software Development for 2016/2017 Deployment
+*For latest on CogniCity v3 development see: https://github.com/urbanriskmap/urbanriskmap-meta/projects/7*
 
 ### 1 Architecture Overview
 CogniCity is divided into the following components:
