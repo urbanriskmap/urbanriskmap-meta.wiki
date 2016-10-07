@@ -15,12 +15,15 @@ In addition, in Jakarta, PetaBencana.id will provide the Emergency Management Ag
 - Server: 
 - Web files:
 
-### 3 Collaboration for Development
+### 3 Report Cards / GRASP
+The key new feature of CogniCity v3.0 will be the development of report cards, enabling resident users to submit flood reports in web-space. Reports will be accessed via one-time-links sent to users via social messaging. This functionality will require significant changes to the reports and server modules, and the addition of HTML cards to front-end web resources. Development for this work can be found in the [cognicity-grasp repository](https://github.com/urbanriskmap/cognicity-grasp).
+
+### 4 Collaboration for Development
 - Top-level ideas/project tracking through GitHub "projects" in the urbanriskmap-meta repository
 - Top-level documentation through GitHub "wiki" in the urbariskmap-meta repository
 - Specific software development, requests, discussion, issues etc. should go in the relevant repository (Reports, Server...)
 
-### 4 Development Tasks Overview
+### 5 Development Tasks Overview
 1. Changes to REM
    * Add a "clear-all" flooded affected areas button to REM
    * Set a default timeout value for flood affected areas
