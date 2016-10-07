@@ -9,21 +9,22 @@ CogniCity is divided into the following components:
 Reference for CogniCity v2.0: https://www.youtube.com/watch?v=O7VDjjeEdN8
 
 ### 2 PetaBencana.id
-PetaBencana.id (Risk Map) will launch two instances of CogniCity in the following cities: Jakarta and Surabaya, with the possiblity of a third city, Bandung, also being operational. Front-end web files for PetaBencana.id (web files for each of the instances will be found at): https://github.com/urbanriskmap/petabencana.id 
+PetaBencana.id (Risk Map) will launch two instances of CogniCity in the following cities: Jakarta and Surabaya, with the possibility of a third city, Bandung, also being operational. Front-end web files for PetaBencana.id (web files for each of the instances will be found at): https://github.com/urbanriskmap/petabencana.id 
 
-In addition, in Jakarta, PetaBencana.id will provide the Emergency Management Agency (BPBD DKI Jakarta) with a “Risk Evaluation Matrix” (REM) to assess incoming resident reports and produce a real-time flood map. The REM runs its own server instance:
-- Server: 
-- Web files:
+### 3 Risk Evaluation Matrix (REM) Jakarta
+In addition to publicly available PetaBencana.id, the project will provide the Emergency Management Agency (BPBD DKI Jakarta) with a “Risk Evaluation Matrix” (REM) to assess incoming resident reports and produce a real-time flood map. The REM runs its own server instance:
+- Server: https://github.com/urbanriskmap/cognicity-rem-server
+- Web files: https://github.com/urbanriskmap/cognicity-rem-web
 
-### 3 Report Cards / GRASP
+### 4 Report Cards / GRASP
 The key new feature of CogniCity v3.0 will be the development of report cards, enabling resident users to submit flood reports in web-space. Reports will be accessed via one-time-links sent to users via social messaging. This functionality will require significant changes to the reports and server modules, and the addition of HTML cards to front-end web resources. Development for this work can be found in the [cognicity-grasp repository](https://github.com/urbanriskmap/cognicity-grasp).
 
-### 4 Collaboration for Development
+### 5 Collaboration for Development
 - Top-level ideas/project tracking through GitHub "projects" in the urbanriskmap-meta repository
 - Top-level documentation through GitHub "wiki" in the urbariskmap-meta repository
 - Specific software development, requests, discussion, issues etc. should go in the relevant repository (Reports, Server...)
 
-### 5 Development Tasks Overview
+### 6 Development Tasks Overview
 1. Changes to REM
    * Add a "clear-all" flooded affected areas button to REM
    * Set a default timeout value for flood affected areas
