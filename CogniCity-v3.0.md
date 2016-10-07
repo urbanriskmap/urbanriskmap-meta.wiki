@@ -20,8 +20,8 @@ In addition to publicly available PetaBencana.id, the project will provide the E
 The key new feature of CogniCity v3.0 will be the development of report cards, enabling resident users to submit flood reports in web-space. Reports will be accessed via one-time-links sent to users via social messaging. This functionality will require significant changes to the reports and server modules, and the addition of HTML cards to front-end web resources. Development for this work can be found in the [cognicity-grasp repository](https://github.com/urbanriskmap/cognicity-grasp).
 
 ### 5 Collaboration for Development
-- Top-level ideas/project tracking through GitHub "projects" in the urbanriskmap-meta repository
-- Top-level documentation through GitHub "wiki" in the urbariskmap-meta repository
+- Top-level ideas/project tracking through GitHub ["projects"](https://github.com/urbanriskmap/urbanriskmap-meta/projects) in the urbanriskmap-meta repository
+- Top-level documentation through GitHub ["wiki"](https://github.com/urbanriskmap/urbanriskmap-meta/wiki) in the urbariskmap-meta repository
 - Specific software development, requests, discussion, issues etc. should go in the relevant repository (Reports, Server...)
 
 ### 6 Development Tasks Overview
