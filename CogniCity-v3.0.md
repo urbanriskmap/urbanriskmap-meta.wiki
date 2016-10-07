@@ -22,23 +22,23 @@ In addition, in Jakarta, PetaBencana.id will provide the Emergency Management Ag
 1. Changes to REM
    * Add a "clear-all" flooded affected areas button to REM
    * Set a default timeout value for flood affected areas
--. Examine use of MassiveJS to support Postgres interactions
+2. Examine use of MassiveJS to support Postgres interactions
    * Reports module
    * Server module
    * REM server module
--. Developing new Report Card / GRASP infrastructure
+3. Developing new Report Card / GRASP infrastructure
    * Design web-based report card interface
    * Integrate report cards with Reports module (PowerTrack/Twitter)
    * Integrate report card data input via Server module
    * Support for images in report cards
    * Prototype other social messaging interfaces for report cards
--. Design and build map UI/UX for instances (Jakarta, Surabaya etc.)
--. Integrate media and outreach efforts and design outputs with web content
+4. Design and build map UI/UX for instances (Jakarta, Surabaya etc.)
+5. Integrate media and outreach efforts and design outputs with web content
   * New Twitter map cards
   * New Twitter video cards
   * Video integration on website
--. Update API Documentation for endpoints
--. Collaborate with PDC to ensure CAP API working
--. Create a space for code documentation
--. Design and build PetaBencana.id home page 
+6. Update API Documentation for endpoints
+7. Collaborate with PDC to ensure CAP API working
+8. Create a space for code documentation
+9. Design and build PetaBencana.id home page 
  
