@@ -1,4 +1,4 @@
-## Software Development for Cognicity v3.0 -> Deployment 2017
+## Software Development for 2016/2017 Deployment
 
 ### 1 Architecture Overview
 CogniCity is divided into the following components:
