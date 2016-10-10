@@ -1,0 +1,14 @@
+# PetaBencana.id Chatbot Specifications
+
+## Keywords
+report, laporkan
+
+## Responses
+### Introduction
+`Hello, I am the PetaBencana.id Bot. To send me your flood report, say '#report'`
+
+### Issue Report
+`Here's a link to your unique flood report [...]`
+
+### Confirmation
+`Thanks for your flood report, I've put it on the map https://petabencana.id`
