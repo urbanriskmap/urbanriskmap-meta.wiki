@@ -4,11 +4,11 @@
 report, laporkan
 
 ## Responses
-### Introduction
-`Hello, I am the PetaBencana.id Bot. To send me your flood report, say '#report'`
+#### Introduction
+`Hello, I am Bencana Bot. To send me your flood report, say '#report'`
 
-### Issue Report
+#### Issue Report
 `Here's a link to your unique flood report [...]`
 
-### Confirmation
+#### Confirmation
 `Thanks for your flood report, I've put it on the map https://petabencana.id`
