@@ -15,10 +15,10 @@ report, laporkan
 
 ## Responses (ID)
 #### Introduction
-`Hello, I am Bencana Bot. To send me your flood report, say '#report'`
+`Halo, ini Bencana Bot. Kalau ada laporan banjir, ketik '#laporkan'`
 
 #### Issue Report
-`Here's a link to your unique flood report [...]`
+`Laporan banjir kamu ada di link ini [...]`
 
 #### Confirmation
-`Thanks for your flood report, I've put it on the map https://petabencana.id`
+`Terima kasih laporannya, laporan kamu sudah ada di peta https://petabencana.id`
