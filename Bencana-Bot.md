@@ -18,7 +18,7 @@ report, laporkan
 `Halo, ini Bencana Bot. Kalau ada laporan banjir, ketik '#laporkan'`
 
 #### Issue Report
-`Laporan banjir kamu ada di link ini [...]`
+`Laporan banjir kamu sudah ada di link ini [...]`
 
 #### Confirmation
-`Terima kasih laporannya, laporan kamu sudah ada di peta https://petabencana.id`
+`Terima kasih laporannya. Laporan kamu bisa dilihat di https://petabencana.id`
