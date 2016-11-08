@@ -2,16 +2,16 @@ _*please refer to this spreadsheet [link](https://docs.google.com/spreadsheets/d
 
 --
 
-|No | Source        | City           | Map Feeds            | Format             | Format Sharing      |
-|---| --------      | ----------     | --------------       | -----------        | -----------         |
-| 1 | QLUE          | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API |
-| 2 | PasangMata (detikcom) | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API |
-| 3 | Twitter | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API |
-| 4 | Flood card (WhatsApp, Twitter, Web) via BOT | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API |
-| 5 | BMKG (Meteorological, Climatological and Geophysical Agency) | Jabodetabek, Bandung, Surabaya | point data of rainfall station | netCDF | *.csv / *.kml (including lat,long) |
-| 6 | BMKG | Jabodetabek, Bandung, Surabaya | realtime rainfall (mm/h) in each rainfall station points | web-based (mm/h) -- accumulation per 10 minutes | API |
-| 7 | Water level in river gauge | Jakarta | - | - |
-| 8 | REM | Jakarta | flooded RW boundaries | - | - |
+|No | Source        | City           | Map Feeds           | Format             | Format Sharing      | available for 2016 |
+|---| --------      | ----------     | --------------      | -----------        | -----------         | -----------        |
+| 1 | QLUE          | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API | Yes |
+| 2 | PasangMata (detikcom) | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API | Yes |
+| 3 | Twitter | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API | Yes |
+| 4 | Flood card (WhatsApp, Twitter, Web) via BOT | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API | Yes |
+| 5 | BMKG (Meteorological, Climatological and Geophysical Agency) | Jabodetabek, Bandung, Surabaya | point data of rainfall station | netCDF | *.csv / *.kml (including lat,long) | Yes |
+| 6 | BMKG | Jabodetabek, Bandung, Surabaya | realtime rainfall (mm/h) in each rainfall station points | web-based (mm/h) -- accumulation per 10 minutes | API | Yes |
+| 7 | Water level in river gauge | Jakarta | - | - | Yes |
+| 8 | REM | Jakarta | flooded RW boundaries | - | - | Yes |
 
 
 --
