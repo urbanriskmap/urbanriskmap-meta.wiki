@@ -71,6 +71,8 @@ you can use the website to get the latest info from the Jakarta Disaster Managem
 #### ID: report_footer
 Supported by
 #### ID: Attribution
-4. ## About.html
+Copyright © UrbanRiskLab.
+
+3. ## About.html
 #### ID: Cards_4_Title
 Add Description
