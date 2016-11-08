@@ -70,7 +70,8 @@ BPBD will use this information to update the flood alart
 you can use the website to get the latest info from the Jakarta Disaster Management Agency
 #### ID: report_footer
 Supported by
-
+#### ID: Attribution
+Copyright © UrbanRiskLab.
 4. ## About.html
 #### ID: Cards_4_Title
 Add Description
