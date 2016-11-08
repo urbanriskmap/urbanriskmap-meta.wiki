@@ -68,26 +68,9 @@ BPBD will use this information to update the flood alart
 #### ID: report_icon_4
 4:Your contribution will show up on the PetaBencana.id
 you can use the website to get the latest info from the Jakarta Disaster Management Agency
-3. ## Card 3
+3. ## About.html
 #### ID: report_footer
 Supported by
-#### ID: Cards_3_option_1
-Take a Photo
-#### ID: Cards_3_option_2
-Choose a file
-
-4. ## Card 4
+4. ## About.html
 #### ID: Cards_4_Title
 Add Description
-#### ID: Cards_4_TextBox_Prompt
-Enter Text Here
-
-5. ## Card 5
-#### ID: Cards_5_Title
-Review & Submit
-#### ID: Cards_5_Alert
-By submitting this report, you are agreeing to the 
-#### ID: Cards_5_Alert_link
-Terms & Conditions 
-#### ID: Cards_5_swipe
-Swipe to submit
