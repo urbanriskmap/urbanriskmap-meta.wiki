@@ -5,7 +5,7 @@ _*please refer to this spreadsheet [link](https://docs.google.com/spreadsheets/d
 |No | Source        | City           | Map Feeds           | Format             | Format Sharing      | available for 2016 |
 |---| --------      | ----------     | --------------      | -----------        | -----------         | -----------        |
 | 1 | QLUE          | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API | Yes |
-| 2 | PasangMata (detikcom) | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API | Yes |
+| 2 | PasangMata (detikcom) | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API | Yes (Bandung, Surabaya from January 2017) |
 | 3 | Twitter | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API | Yes |
 | 4 | Flood card (WhatsApp, Twitter, Web) via BOT | Jabodetabek, Bandung, Surabaya | flood citizen report | web-based (lat,long) | API | Yes |
 | 5 | BMKG (Meteorological, Climatological and Geophysical Agency) | Jabodetabek, Bandung, Surabaya | point data of rainfall station | netCDF | *.csv / *.kml (including lat,long) | Yes |
