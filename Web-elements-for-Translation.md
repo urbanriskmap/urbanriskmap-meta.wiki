@@ -23,8 +23,8 @@ Neck-high
 #### ID: Cards_3_Title
 Upload a photo
 
-###ID: Cards_3_option_1
+#### ID: Cards_3_option_1
 Take a Photo
 
-### ID: Cards_3_option_2
+#### ID: Cards_3_option_2
 Choose a file
