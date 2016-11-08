@@ -1,8 +1,8 @@
-# Cards
-ID: Cards_1_title
+# H1 Cards
+# H2 ID: Cards_1_title
 Text_English: Select Location
 
-ID: Cards_2_Title
+# H2 ID: Cards_2_Title
 Text_English: Report Height of Flooding
 
 ID: Cards_2_SliderOption_1
