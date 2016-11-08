@@ -74,5 +74,7 @@ Supported by
 Copyright © UrbanRiskLab.
 
 3. ## About.html
-#### ID: Cards_4_Title
-Add Description
+#### ID: H1_Title_option 1
+PetaBencana harnesses the power of social media to gather, sort, and display information about flooding in real time.
+#### ID: H1_Title_option 2
+PetaBencana.id is a free online community risk map that allows residents in Indonesia to share time-critical information via social media and instant messaging.
