@@ -40,6 +40,7 @@ By submitting this report, you are agreeing to the
 Terms & Conditions 
 #### ID: Cards_5_swipe
 Swipe to submit
+*
 ***
 # Website
 1. ## Index.html
