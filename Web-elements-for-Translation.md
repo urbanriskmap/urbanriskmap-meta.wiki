@@ -5,14 +5,13 @@ Select Location
 
 2. ## Card 2
 
-⋅⋅ * ID: Cards_2_Title
-.. * Report Height of Flooding
+#### ID: Cards_2_Title
+Report Height of Flooding
 
-⋅⋅ * ID: Cards_2_SliderOption_1
+#### ID: Cards_2_SliderOption_1
 Ankle-deep
 
-
-⋅⋅*#### ID: Cards_2_SliderOption_2
+#### ID: Cards_2_SliderOption_2
 Knee-deep
 
 
