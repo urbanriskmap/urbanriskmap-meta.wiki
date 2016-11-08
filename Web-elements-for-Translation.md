@@ -1,9 +1,9 @@
 # Cards
- ## 1. Card 1
+1.  ## Card 1
 #### ID: Cards_1_title
 Select Location
 
- ## 2. Card 2
+2. ## Card 2
 #### ID: Cards_2_Title
 Report Height of Flooding
 #### ID: Cards_2_SliderOption_1
@@ -15,7 +15,7 @@ Waist-high
 #### ID: Cards_2_SliderOption_4
 Neck-high
 
-## 3. Card 3
+3. ## Card 3
 #### ID: Cards_3_Title
 Upload a photo
 #### ID: Cards_3_option_1
