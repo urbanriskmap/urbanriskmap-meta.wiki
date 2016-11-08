@@ -23,4 +23,19 @@ Take a Photo
 #### ID: Cards_3_option_2
 Choose a file
 
+4. ## Card 4
+#### ID: Cards_4_Title
+Add Description
+#### ID: Cards_4_TextBox_Prompt
+Enter Text Here
+
+5. ## Card 5
+#### ID: Cards_5_Title
+Review & Submit
+#### ID: Cards_5_Alert
+By submitting this report, you are agreeing to the 
+#### ID: Cards_5_Alert_link
+Terms & Conditions 
+#### ID: Cards_5_swipe
+Swipe to submit
 
