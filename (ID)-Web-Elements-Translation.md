@@ -1,3 +1,6 @@
+
+> Refer to this : https://github.com/urbanriskmap/urbanriskmap-meta/wiki/Web-elements-for-Translation
+
 # Card
 1. ## Card 1
 #### ID: Cards_1_title
