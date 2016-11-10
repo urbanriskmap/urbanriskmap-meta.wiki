@@ -1,11 +1,11 @@
-# Cards
+# Card
 1. ## Card 1
 #### ID: Cards_1_title
-Select Location
+Pilih Lokasi
 
 2. ## Card 2
 #### ID: Cards_2_Title
-Report Height of Flooding
+Laporkan Tinggi Genangan
 #### ID: Cards_2_ReportData
 Height of flooding:
 #### ID: Cards_2_SliderOption_1
