@@ -14,15 +14,20 @@
 
 #### GRASP Cards
 - [get+put] data.petabencana.id/cards/:id (validate/accept card data)
+- [get+put] data.petabencana.id/cards/image/:id (validate/accept images)
 
 #### REM
 - [get] data.petabencana.id/floods
 
-#### Infrastructure
-- [get] data.petabencana.id/sensors
+#### Floodgauges
 - [get] data.petabencana.id/floodgauges
-- [get] data.petabencana.id/pumps
-- [get] data.petabencana.id/floodgates
-- [get] data.petabencana.id/waterways
 
+#### Infrastructure
+- [get] data.petabencana.id/infrastructure/pumps
+- [get] data.petabencana.id/infrastructure/floodgates
+- [get] data.petabencana.id/infrastructure/waterways
+
+#### Sensors
+- smartsensors?
+- rainfall gauge data?
 
