@@ -9,8 +9,8 @@
 
 #### Reports
 - [get] data.petabencana.id/reports (all reports, last hour)
-- [get] data.petabencana.id/reports:INSTANCE_REGION_CODE (reports by Petabencana.id Instance Region)
-- [get] data.petabencana.id/reports:ID (reports by ID)
+- [get] data.petabencana.id/reports?city=INSTANCE_REGION_CODE (Petabencana.id Instance Region 3 letter code)
+- [get] data.petabencana.id/reports/:id (reports by ID)
 
 #### GRASP Cards
 - [get+put] data.petabencana.id/cards/:id (validate/accept card data)
