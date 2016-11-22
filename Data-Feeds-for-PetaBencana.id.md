@@ -12,8 +12,8 @@ _*please refer to this spreadsheet [link](https://docs.google.com/spreadsheets/d
 | 6 | BMKG | Jabodetabek, Bandung, Surabaya | realtime rainfall (mm/h) in each rainfall station points | web-based (mm/h) -- accumulation per 10 minutes | API | Yes |
 | 7 | Water level in river gauge | Jakarta | - | - | Yes |
 | 8 | REM | Jakarta | flooded RW boundaries | - | - | Yes |
-
-
+| 9 | ZMAP/ZEARS | Jakarta | Flood reports | API | - | Yes |
+| 10 | AtmaGo | Jakarta | Flood reports | API | - | Not ready until 2017 |
 --
 
 _*we are still trying to get all of the waterways and water level data (in shapefile format) for Jabodetabek, Bandung, Surabaya_
