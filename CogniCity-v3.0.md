@@ -14,6 +14,7 @@
 |CogniCity-Reports-Telegram|Yes|Yes|Yes|Yes|No|
 |CogniCity-Server-Lambda (cards)|Yes|Yes|No|N/A|No|
 |Image lambda?|?|?|?|?|?|
+|REM?|?|?|?|?|?|
 
 
 ### 1 Architecture Overview
