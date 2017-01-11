@@ -1,17 +1,16 @@
 # Description of procedure to launch petabencana.id
 
 ## Steps
-1. Make sure @petabencana Twitter account is ready (see sub-steps [here](https://github.com/urbanriskmap/cognicity-reports-powertrack/issues/5#issuecomment-270228028)).
-2. Test new bot on testing account, then once confirmed stop the bot process and update configuration (on the bot EC2 instance and in git) accordingly.
-3. Create RDS snapshot from cognicity-schema, and launch new RDS instance, then adjust environment variables in ElasticBeanstalk and Lambdas, plus configuration for reports instance. Save new RDS password in LastPass.
-4. Clear out images s3 bucket.
-5. Reconfigure production CloudFront distribution to have petabencana.id as its CNAME and change certificate to petabencana.id certificate.
-6. After changes from 3 have propagated, update DNS entry for petabencana.id to point to production CloudFront distribution.
-7. Update the certificate and CNAME for (www.)petajakarta.org (redirection content) CloudFront distribution
-8. Stop the old bot process and start the new bot process.
-9. Change the DNS for petajakarta.org to point to the redirection content.
-10. Redirect rem.petajakarta.org—actual process depends on type of redirection if any TBD.
-11. Matthew and Tom to monitor new bot (logs and on Twitter) and also keep an eye on database, field office to monitor @petabencana mentions for reports of any issues with the bot or web site. 
+1. Create RDS snapshot from cognicity-schema, and launch new RDS instance, then adjust environment variables in ElasticBeanstalk and Lambdas. Save new RDS password in LastPass. 
+2. Clear out images s3 bucket.
+3. Reconfigure production CloudFront distribution to have petabencana.id as its CNAME and change certificate to petabencana.id certificate.
+4. After changes from 3 have propagated, update DNS entry for petabencana.id to point to production CloudFront distribution.
+5. Update the certificate and CNAME for (www.)petajakarta.org (redirection content) CloudFront distribution
+6. Stop the old bot process, swap @petabencana and @petajkt, and start the new bot process.
+7. Test new bot on testing account, then once confirmed stop the bot process and update configuration (on the bot EC2 instance and in git) accordingly.
+8. Change the DNS for petajakarta.org to point to the redirection content.
+10. Redirect rem.petajakarta.org—actual process depends on type of redirection if any TBD. May need to defer this until post-launch.
+11. Matthew and Tom to monitor new bot (logs and on Twitter) and also keep an eye on database, field office to monitor @petabencana and @petajkt mentions for reports of any issues with the bot or web site. 
 
 ## Tidy up steps:
 1. Close down ElasticBeanstalk for petajakarta.org.
