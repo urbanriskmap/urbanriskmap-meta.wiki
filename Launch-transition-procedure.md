@@ -3,7 +3,7 @@
 ## Steps
 1. Make sure @petabencana Twitter account is ready (see sub-steps [here](https://github.com/urbanriskmap/cognicity-reports-powertrack/issues/5#issuecomment-270228028)).
 2. Test new bot on testing account, then once confirmed stop the bot process and update configuration (on the bot EC2 instance and in git) accordingly.
-3. Create RDS snapshot from cognicity-schema, and launch new RDS instance, then adjust environment variables in ElasticBeanstalk and Lambdas. 
+3. Create RDS snapshot from cognicity-schema, and launch new RDS instance, then adjust environment variables in ElasticBeanstalk and Lambdas, plus configuration for reports instance. Save new RDS password in LastPass.
 4. Clear out images s3 bucket.
 5. Reconfigure production CloudFront distribution to have petabencana.id as its CNAME and change certificate to petabencana.id certificate.
 6. After changes from 3 have propagated, update DNS entry for petabencana.id to point to production CloudFront distribution.
