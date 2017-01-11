@@ -1,3 +1,5 @@
+Updated ID translations available at: https://github.com/urbanriskmap/urbanriskmap-meta/wiki/(ID)-Web-Elements-Translation
+
 # Cards
 1. ## Card 1
 #### ID: Cards_1_title
