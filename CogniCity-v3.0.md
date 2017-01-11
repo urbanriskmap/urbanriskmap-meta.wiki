@@ -13,6 +13,7 @@
 |CogniCity-Reports-Lambda (Qlue)|Yes|Yes|Yes|N/A|No|
 |CogniCity-Reports-Telegram|Yes|Yes|Yes|Yes|No|
 |CogniCity-Server-Lambda (cards)|Yes|Yes|No|N/A|No|
+|Image lambda?|?|?|?|?|?|
 
 
 ### 1 Architecture Overview
