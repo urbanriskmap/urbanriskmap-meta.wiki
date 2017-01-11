@@ -1,7 +1,7 @@
 # PetaBencana.id Chatbot Specifications
 
 ## Keywords
-report, laporkan
+Banjir, Flood
 
 ## Responses (EN)
 #### Introduction
