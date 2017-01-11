@@ -13,8 +13,8 @@
 |CogniCity-Reports-Lambda (Qlue)|Yes|Yes|Yes|N/A|No|
 |CogniCity-Reports-Telegram|Yes|Yes|Yes|Yes|No|
 |CogniCity-Server-Lambda (cards)|Yes|Yes|No|N/A|No|
-|Image lambda?|?|?|?|?|?|
-|REM?|?|?|?|?|?|
+|Image-lambda|Yes|Yes|Yes|N/A|No|
+|CogniCity-REM-v3|No|No|Yes|No|No|
 
 
 ### 1 Architecture Overview
