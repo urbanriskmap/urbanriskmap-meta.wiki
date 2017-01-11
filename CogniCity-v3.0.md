@@ -3,8 +3,8 @@
 ### CogniCity v3.0 Modules for PetaBencana.id Deployment
 |Module|Prod Ready?|Configured for Prod?|Master branch up to date?|Translation complete?|v3.0 Release?|
 |------|-----------|--------------------|-------------------------|---------------------|-------------|
-|PetaBencana.id|No|No|No|No|No|No|
-|Cognicity-Server-v3|Yes|Yes|No|N/A|No|
+|PetaBencana.id|No|Yes|No|No|Yes|No|
+|Cognicity-Server-v3|Yes|Yes|Yes|N/A|No|
 |CogniCity-Schema|Yes|Yes|Yes|N/A|No|
 |CogniCity-Reports|Yes|Yes|Yes|N/A|No|
 |CogniCity-Reports-Powertrack|No|No|Yes|No|No|
