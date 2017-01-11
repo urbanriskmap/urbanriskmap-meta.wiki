@@ -7,7 +7,7 @@
 |Cognicity-Server-v3|Yes|Yes|Yes|N/A|No|
 |CogniCity-Schema|Yes|Yes|Yes|N/A|No|
 |CogniCity-Reports|Yes|Yes|Yes|N/A|No|
-|CogniCity-Reports-Powertrack|No|No|Yes|No|No|
+|CogniCity-Reports-Powertrack|Yes|Yes|Yes|Yes|No|
 |CogniCity-Reports-Detik|Yes|Yes|Yes|N/A|No|
 |CogniCity-Grasp|Yes|Yes|Yes|Yes|No|
 |CogniCity-Reports-Lambda (Qlue)|Yes|Yes|Yes|N/A|No|
