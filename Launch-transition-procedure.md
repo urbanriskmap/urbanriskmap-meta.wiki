@@ -5,7 +5,7 @@
 2. Clear out images s3 bucket.
 3. Reconfigure production CloudFront distribution to have petabencana.id as its CNAME and change certificate to petabencana.id certificate.
 4. After changes from 3 have propagated, update DNS entry for petabencana.id to point to production CloudFront distribution.
-5. Update the certificate and CNAME for (www.)petajakarta.org (redirection content) CloudFront distribution
+5. Update the certificate and CloudFront distribution CNAME for (www.)petajakarta.org (redirection content).
 6. Stop the old bot process, swap @petabencana and @petajkt, and start the new bot process.
 7. Test new bot on testing account, then once confirmed stop the bot process and update configuration (on the bot EC2 instance and in git) accordingly.
 8. Change the DNS for petajakarta.org to point to the redirection content.
