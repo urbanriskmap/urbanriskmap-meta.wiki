@@ -1,5 +1,14 @@
 ## Software Development for 2016/2017 Deployment
-*For latest on CogniCity v3 development see: https://github.com/urbanriskmap/urbanriskmap-meta/projects/7*
+
+### CogniCity v3.0 Modules for PetaBencana.id Deployment
+|Module|Prod Ready?|Configured for Prod?|Master branch up to date?|Translation complete?|v3.0 Release?|
+|------|-----------|--------------------|-------------------------|---------------------|-------------|
+|PetaBencana.id|No|No|No|No|No|No|
+|Cognicity-Server-v3|Yes|Yes|No|N/A|No|
+|CogniCity-Schema|Yes|Yes|Yes|N/A|No|
+|CogniCity-Reports|Yes|Yes|Yes|N/A|No|
+|CogniCity-Reports-Powertrack|No|No|Yes|No|No|
+|CogniCity-Reports-Detik|Yes|Yes|Yes|N/A|No|
 
 ### 1 Architecture Overview
 CogniCity is divided into the following components:
