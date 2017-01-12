@@ -1,7 +1,8 @@
 # Description of procedure to launch petabencana.id
 
 ## Steps
-1. ~~Create RDS snapshot from cognicity-schema~~, and launch new RDS instance (multi-AZ, and add CPU alerting to SNS), then adjust environment variables in ElasticBeanstalk and Lambdas. Save new RDS password in LastPass.
+0. ~~Get new, 1-year certificates for data.petabencana.id and data-dev.petabencana.id~~, and install them.
+1. ~~Create RDS snapshot from cognicity-schema, and launch new RDS instance (multi-AZ,~~ and add CPU alerting to SNS), then adjust environment variables in ElasticBeanstalk and Lambdas. Save new RDS password in LastPass.
 3. Clear out images s3 bucket.
 4. Double check that deployed source code for master branches points to production environment (now at petabencana.id for static content, and prod data still at data.petabencana.id).  
 5. Reconfigure production CloudFront distribution to have petabencana.id as its CNAME and change certificate to petabencana.id certificate. Also review caching for prod and dev CloudFront distributions.
@@ -20,7 +21,8 @@
 4. Take RDS snapshot of old databases and then close down those old RDS instances.
 5. Remove termination protection for the old bot EC2 instance, then terminate it, and remove its DNS entry.
 6. Migrate @petajakarta.org emails as required, set @petajakarta.org aliases in WorkMail, and update MX DNS entry to send @petajakarta.org email to @petabencana.id 
-7. Protect master branches.
+7. Protect master branches (as I go).
+8. Store copies of certs and email receipts.
 
 ## Notes
 * Suggest that if certificate manager is not integrated with API gateway that we purchase a certificate and install on (prod) API Gateway prior to launch. For dev API Gateway we can continue to use letsencrypt provided you can wear a little downtime on dev API Gateway when I renew that certificate (every 90 days).
