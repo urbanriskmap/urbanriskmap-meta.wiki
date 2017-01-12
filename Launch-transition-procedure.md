@@ -20,7 +20,7 @@
 4. Take RDS snapshot of old databases and then close down those old RDS instances.
 5. Remove termination protection for the old bot EC2 instance, then terminate it, and remove its DNS entry.
 6. Migrate @petajakarta.org emails as required, set @petajakarta.org aliases in WorkMail, and update MX DNS entry to send @petajakarta.org email to @petabencana.id 
-7. Make it so that only @talltom and @matthewberryman have access to master branches of repos.
+7. Protect master branches.
 
 ## Notes
 * Suggest that if certificate manager is not integrated with API gateway that we purchase a certificate and install on (prod) API Gateway prior to launch. For dev API Gateway we can continue to use letsencrypt provided you can wear a little downtime on dev API Gateway when I renew that certificate (every 90 days).
