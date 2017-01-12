@@ -1,10 +1,10 @@
 # Description of procedure to launch petabencana.id
 
 ## Steps
-0. ~~Get new, 1-year certificates for data.petabencana.id and data-dev.petabencana.id~~, and install them.
-1. ~~Create RDS snapshot from cognicity-schema, and launch new RDS instance (multi-AZ, and add CPU alerting to SNS)~~, then adjust environment variables in ElasticBeanstalk and Lambdas. Save new RDS password in LastPass.
-3. Clear out images s3 bucket.
-4. Double check that deployed source code for master branches points to production environment (now at petabencana.id for static content, and prod data still at data.petabencana.id).  
+0. ~~Get new, 1-year certificates for data.petabencana.id and data-dev.petabencana.id, and install them.~~
+1. ~~Create RDS snapshot from cognicity-schema, and launch new RDS instance (multi-AZ, and add CPU alerting to SNS), then adjust environment variables in ElasticBeanstalk and Lambdas~~ and config on reports EC2 instances. ~~Save new RDS password in LastPass.~~
+3. ~~Clear out images s3 bucket.~~
+4. ~~Double check that deployed source code for master branches points to production environment (now at petabencana.id for static content, and prod data still at data.petabencana.id).~~
 5. Reconfigure production CloudFront distribution to have petabencana.id as its CNAME and change certificate to petabencana.id certificate. Also review caching for prod and dev CloudFront distributions.
 6. After changes from 5 have propagated, update DNS entry for petabencana.id to point to production CloudFront distribution.
 5. Update the certificate and CloudFront distribution CNAME for (www.)petajakarta.org (redirection content). 
