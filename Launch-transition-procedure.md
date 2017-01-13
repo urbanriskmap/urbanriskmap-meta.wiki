@@ -22,7 +22,7 @@
 5. ~~Remove termination protection for the old bot EC2 instance, then terminate it, taking a snapshot, and remove its DNS entry.~~
 6. Migrate @petajakarta.org emails as required, set @petajakarta.org aliases in WorkMail, and update MX DNS entry to send @petajakarta.org email to @petabencana.id 
 7. ~~Protect master branches.~~
-8. Store copies of certs, and email receipts.
+8. ~~Store copies of certs, and email receipts~~.
 9. Update translations wiki with changes to dialogue.
 
 ## Notes
