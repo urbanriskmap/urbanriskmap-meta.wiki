@@ -5,12 +5,12 @@
 1. ~~Create RDS snapshot from cognicity-schema, and launch new RDS instance (multi-AZ, and add CPU alerting to SNS), then adjust environment variables in ElasticBeanstalk and Lambdas and config~~ on reports EC2 instances. ~~Save new RDS password in LastPass.~~
 3. ~~Clear out images s3 bucket.~~
 4. ~~Double check that deployed source code for master branches points to production environment (now at petabencana.id for static content, and prod data still at data.petabencana.id).~~
-5. Reconfigure production CloudFront distribution to have petabencana.id as its CNAME and change certificate to petabencana.id certificate. ~~Also review caching for prod and dev CloudFront distributions.~~
-6. After changes from 5 have propagated, update DNS entry for petabencana.id to point to production CloudFront distribution.
-5. Update the certificate and CloudFront distribution CNAME for (www.)petajakarta.org (redirection content). 
-6. Await confirmation from Tom that REM code is ready, and from Dika that she's at BPBD for REM launch and training, before proceeding with remaining steps.
-7. Stop the old bot process, do setup of twitter accounts, and start the new bot process.
-8. Test new bot on testing account, then once confirmed stop the bot process and update configuration (on the bot EC2 instance and in git) accordingly.
+5. ~~Reconfigure production CloudFront distribution to have petabencana.id as its CNAME and change certificate to petabencana.id certificate. Also review caching for prod and dev CloudFront distributions.~~
+6. ~~After changes from 5 have propagated, update DNS entry for petabencana.id to point to production CloudFront distribution.~~
+5. ~~Update the certificate and CloudFront distribution CNAME for (www.)petajakarta.org (redirection content).~~ 
+6. Await confirmation from Tom that REM code is ready, and from Dika that she's at BPBD for REM launch and training, before proceeding with remaining steps. - deffered, old REM works against new public site for now.
+7. ~~Stop the old bot process, do setup of twitter accounts, and start the new bot process.~~
+8. ~~Test new bot on testing account, then once confirmed stop the bot process~~ and update configuration (on the bot EC2 instance and in git) accordingly.
 9. Change the DNS for petajakarta.org to point to the redirection content.
 11. Matthew and Tom to monitor new bot (logs and on Twitter) and also keep an eye on database, field office to monitor @petabencana and @petajkt mentions for reports of any issues with the bot or web site. 
 
