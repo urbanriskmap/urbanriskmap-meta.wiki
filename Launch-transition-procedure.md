@@ -17,12 +17,12 @@
 ## Tidy up steps:
 1. ~~Close down ElasticBeanstalk for petajakarta.org~~ and rem.petajakarta.org and remove DNS entry for rem.petajakarta.org.
 2. ~~Remove holding page petabencana.id CloudFront distribution and underlying s3 bucket.~~
-3. Remove ap-southeast-1 copy of (www.)petajakarta.org certificate (leaving us-east-1 copy for CloudFront), and remove static.petajakarta.org and prod.petabencana.id certificates (both in us-east-1).
+3. ~~Remove ap-southeast-1 copy of (www.)petajakarta.org certificate (leaving us-east-1 copy for CloudFront), and remove static.petajakarta.org and prod.petabencana.id certificates (both in us-east-1).~~ When new REM launches, also remove its cert from ap-southeast-1.
 4. Take RDS snapshot of old databases and then close down those old RDS instances.
 5. ~~Remove termination protection for the old bot EC2 instance, then terminate it, taking a snapshot, and remove its DNS entry.~~
 6. Migrate @petajakarta.org emails as required, set @petajakarta.org aliases in WorkMail, and update MX DNS entry to send @petajakarta.org email to @petabencana.id 
 7. Protect master branches (as I go).
-8. Store copies of certs and email receipts.
+8. Store copies of certs, and email receipts.
 9. Update translations wiki with changes to dialogue.
 
 ## Notes
