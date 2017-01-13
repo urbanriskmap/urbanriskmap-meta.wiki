@@ -23,6 +23,7 @@
 6. Migrate @petajakarta.org emails as required, set @petajakarta.org aliases in WorkMail, and update MX DNS entry to send @petajakarta.org email to @petabencana.id 
 7. Protect master branches (as I go).
 8. Store copies of certs and email receipts.
+9. Update translations wiki with changes to dialogue.
 
 ## Notes
 * Suggest that if certificate manager is not integrated with API gateway that we purchase a certificate and install on (prod) API Gateway prior to launch. For dev API Gateway we can continue to use letsencrypt provided you can wear a little downtime on dev API Gateway when I renew that certificate (every 90 days).
