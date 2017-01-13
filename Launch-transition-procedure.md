@@ -8,7 +8,7 @@
 5. ~~Reconfigure production CloudFront distribution to have petabencana.id as its CNAME and change certificate to petabencana.id certificate. Also review caching for prod and dev CloudFront distributions.~~
 6. ~~After changes from 5 have propagated, update DNS entry for petabencana.id to point to production CloudFront distribution.~~
 5. ~~Update the certificate and CloudFront distribution CNAME for (www.)petajakarta.org (redirection content).~~ 
-6. Await confirmation from Tom that REM code is ready, and from Dika that she's at BPBD for REM launch and training, before proceeding with remaining steps. - deffered, old REM works against new public site for now.
+6. Await confirmation from Tom that REM code is ready, and from Dika that she's at BPBD for REM launch and training, before proceeding with remaining steps. - deferred, old REM works against new public site for now.
 7. ~~Stop the old bot process, do setup of twitter accounts, and start the new bot process.~~
 8. ~~Test new bot on testing account, then once confirmed stop the bot process and update configuration (on the bot EC2 instance and in git) accordingly.~~
 9. ~~Change the DNS for petajakarta.org to point to the redirection content.~~
