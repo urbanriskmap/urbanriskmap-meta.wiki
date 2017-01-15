@@ -22,10 +22,15 @@
 5. ~~Remove termination protection for the old bot EC2 instance, then terminate it, taking a snapshot, and remove its DNS entry.~~
 6. Migrate @petajakarta.org emails as required, set @petajakarta.org aliases in WorkMail, and update MX DNS entry to send @petajakarta.org email to @petabencana.id 
 7. ~~Protect master branches.~~
-8. ~~Store copies of certs, and email receipts~~.
+8. ~~Store copies of certs, and email receipts.~~
 9. Update translations wiki with changes to dialogue.
 
 # Steps to launch REM
+## Steps
+1. ~~Matthew to update jenkins build for prod to deploy production environment settings along with master branch to rem.petabencana.id.~~
+2. ~~Matthew to set up jenkins build for dev to deploy dev environment settings along with dev branch to rem-dev.petabencana.id.~~
+3. Tom to ensure any future work goes into dev branch.
 
-
-
+## Tidy up steps
+1. Matthew to lock down master branch for cognicity-rem-v3
+2. Matthew to close down / adjust size of dev database after Matthew and Tom reach decision asap on this (as this has cost implications) on what to do with it.
