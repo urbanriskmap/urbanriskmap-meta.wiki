@@ -25,4 +25,7 @@
 8. ~~Store copies of certs, and email receipts~~.
 9. Update translations wiki with changes to dialogue.
 
+# Steps to launch REM
+
+
 
