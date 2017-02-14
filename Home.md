@@ -15,5 +15,8 @@ Issues with current software:
 Discussions
 - [Gitter](https://gitter.im/urbanriskmap)
 
+## Editing
+- if you create a new page, don't forget to edit the menu [[_Sidebar]]
+
 
 
