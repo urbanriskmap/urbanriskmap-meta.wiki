@@ -1,13 +1,28 @@
+### Meta
+urbanriskmap-meta
 
-Web:
+### Web:
 petabencana.id
 cognicity-rem-v3
 petabencana-docs
-Server:
-Cognicity-server-v3
 
-Reports:
-Cognicity-reports
- Cognicity-reports-powertrack
-Cognicity-grasp
-cogniciy-repor
+### Server:
+Cognicity-server-v3
+cognicity-server-lambda (lambda modules to support server API functions)
+image-lambda (lambda module to resize images)
+
+### Reports:
+cognicity-reports
+cognicity-reports-powertrack
+cognicity-grasp (dependency of Powertrack)
+cognicity-reports-lambda (lambda modules to get reports from different data sources)
+
+
+### To Mark as Outdated - deprecated 
+cognicity-reports-twitter
+
+### For removal (from urbanriskmap)
+cognicity-rem-server
+cognicity-rem-web
+cogniciy-reports-qlue
+
