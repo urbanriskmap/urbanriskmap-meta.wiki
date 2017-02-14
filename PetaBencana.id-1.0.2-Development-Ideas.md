@@ -11,3 +11,4 @@ Enhancements
 - check landscape orientation
 - add page titles to help Google analytics
 - Microsoft Edge support
+- Touch screen laptop support
