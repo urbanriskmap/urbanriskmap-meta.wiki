@@ -5,7 +5,7 @@
 
 
 **CogniCity**
-* [[v3.0 Code Review v3.0]]
+* [[v3.0 Code Review]]
 * [[v3.0 Development]]
 * [[v3.0 Module List]]
 
