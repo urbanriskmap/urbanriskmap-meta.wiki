@@ -1,0 +1,19 @@
+1. Code Documentation (in-code/in-line)
+    - JSDoc Standard: http://usejsdoc.org/ 
+    - Google ES6 Standard: https://google.github.io/styleguide/jsguide.html 
+2. Testing
+    - Abe to present Browserstack integration with Karma
+3. Architecture Review
+    - Whole system (whiteboard)
+    - Front-end Identify Areas for Refactoring
+    - Twitter/PowerTrack reports module 
+4. Review GitHub Repos 
+    - Tidy README.md(s)
+    - https://github.com/urbanriskmap/urbanriskmap-meta/wiki/follow-up-tasks 
+5. Tag release across all repos
+6. Review GitHub Issues
+    - Issues from Field Office
+7. Plan Next release
+    - https://github.com/urbanriskmap/petabencana.id/wiki/Release-1.0.2-Development-Ideas 
+
+
