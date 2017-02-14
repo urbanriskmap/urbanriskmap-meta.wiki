@@ -6,11 +6,11 @@
 * [[Launch transition procedure]]
 
 **CogniCity**
+* [[Deployment follow up tasks]]
 * [[v3.0 Code Review]]
 * [[v3.0 Development Overview]]
 * [[v3.0 Module List]]
 * [[v3.0 Server Endpoints & Site Map]]
-* [[Deployment follow up tasks]]
 
 **RiskMap.in**
 * [[FloodMap.in]]
