@@ -6,7 +6,7 @@
 
 **CogniCity**
 * [[Development v3.0]]
-* [[Module List (v3.0)]]
+* [[Module List v3.0]]
 
 **Translations**
 * [[Bencana Bot]]
