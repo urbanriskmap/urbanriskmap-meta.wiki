@@ -1,4 +1,4 @@
-This document is out of date. Please refer to docs.petabencana.id.
+This document is out of date. Please refer to https://docs.petabencana.id (https://github.com/urbanriskmap/petabencana-docs)
 
 ## Pages/Templates/Routes
 - petabencana.id (overview map + zoom to map on user location)
