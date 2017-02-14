@@ -1,5 +1,3 @@
-# urbanriskmap-meta wiki
-
 ## Development of Urban Risk Maps and CogniCity software
 
 Things that should be shared in this wiki:
