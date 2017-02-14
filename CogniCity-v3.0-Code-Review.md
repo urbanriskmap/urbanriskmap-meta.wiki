@@ -2,7 +2,9 @@
     - JSDoc Standard: http://usejsdoc.org/ 
     - Google ES6 Standard: https://google.github.io/styleguide/jsguide.html 
     - Tidy README.md(s)
-    - https://github.com/urbanriskmap/urbanriskmap-meta/wiki/follow-up-tasks 
+    - https://github.com/urbanriskmap/urbanriskmap-meta/wiki/follow-up-tasks
+    - check JSHint enabled
+    - check Travis
 2. Testing
     - Abe to present Browserstack integration with Karma
 3. Architecture Review
