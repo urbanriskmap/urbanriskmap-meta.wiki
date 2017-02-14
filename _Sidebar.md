@@ -12,6 +12,7 @@
 * [[v3.0 Server Endpoints & Site Map]]
 
 **RiskMap.in**
+* [[FloodMap.in]]
 
 **Translations**
 * [[Bencana Bot]]
