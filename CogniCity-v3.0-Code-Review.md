@@ -7,7 +7,10 @@
     - Whole system (whiteboard)
     - Front-end Identify Areas for Refactoring
     - Twitter/PowerTrack reports module 
-    - New cities
+4. New cities
+    - identify which modules work and scale
+    - identify where refactoring would help
+    - split petabencana.id into urbanriskmap-submodules?
 4. Review GitHub Repos 
     - Tidy README.md(s)
     - https://github.com/urbanriskmap/urbanriskmap-meta/wiki/follow-up-tasks 
