@@ -16,7 +16,7 @@ Discussions
 - [Gitter](https://gitter.im/urbanriskmap)
 
 ## Editing
-- if you create a new page, don't forget to edit the menu [[_Sidebar]]
+- if you create a new page, don't forget to edit the menu [_Sidebar](https://github.com/urbanriskmap/urbanriskmap-meta/wiki/_Sidebar/_edit)
 
 
 
