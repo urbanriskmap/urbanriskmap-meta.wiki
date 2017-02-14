@@ -9,4 +9,5 @@
 
 **Translations**
 * [[Bencana Bot]]
-* [[Web elements [EN]]]]
+* [[Web elements (EN)]]
+* [[Web elements (ID)]]
