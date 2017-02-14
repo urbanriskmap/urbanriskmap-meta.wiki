@@ -5,7 +5,7 @@
 
 
 **CogniCity**
-* [[CogniCity-v3.0]]
+* [[Development v3.0]]
 * [[Module List (v3.0)]]
 
 **Translations**
