@@ -1,7 +1,19 @@
 # urbanriskmap-meta wiki
 
-The Urban Risk Map Meta Wiki contains information regarding the development and deployment of Urban Risk Map instances, principally PetaBencana.id (Risk Map Indonesia).
+## Development of Urban Risk Maps and CogniCity software
 
-For project management and tasks please see "Projects" above.
+Things that should be shared in this wiki:
+- new ideas!
+- planning for future releases
+- documentation shared between different teams
+- notes from meetings
+- translation requests
 
-This "meta" repository is to discuss and manage projects as a whole, for more specific details (e.g. software bugs) please refer to the appropriate repository.
+Issues with current software:
+- create a GitHub issue in the appropriate repository
+
+Discussions
+- [Gitter](https://gitter.im/urbanriskmap)
+
+
+
