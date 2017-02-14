@@ -1,3 +1,5 @@
+This document is out of date. Please refer to docs.petabencana.id.
+
 ## Pages/Templates/Routes
 - petabencana.id (overview map + zoom to map on user location)
 - petabencana.id/jakarta (zoom map to Jakarta)
