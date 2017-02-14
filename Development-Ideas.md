@@ -1,3 +1,6 @@
+v1.0.2
+======
+
 New Features
 ------------
 
@@ -12,3 +15,6 @@ Enhancements
 - add page titles to help Google analytics
 - Microsoft Edge support
 - Touch screen laptop support
+
+v2.0
+====
