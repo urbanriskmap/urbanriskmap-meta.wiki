@@ -12,6 +12,7 @@ Issues with current software:
 
 Discussions
 - [Gitter](https://gitter.im/urbanriskmap)
+- create issues with 'discussion' tag in this repository
 
 ## Editing
 - if you create a new page, don't forget to edit the menu [_Sidebar](https://github.com/urbanriskmap/urbanriskmap-meta/wiki/_Sidebar/_edit)
