@@ -6,3 +6,4 @@
 * Generate DOIs ? using Zenodo
 * Use Travis CI more widely.
 * Improve test coverage.
+* Remove version names from repo names. I.e. cognicity-server-v3.
