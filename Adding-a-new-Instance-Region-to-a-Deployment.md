@@ -11,4 +11,6 @@
 
     (c) Twitter (Replies): update `instance_regions` variable in cognicity-reports-twitter-lambda
 
+    (d) Twitter (DM Chatbot): Doesn't currently support multiple cities (hard coded for Broward, Florida)
+
 ### Front-end Web Client
