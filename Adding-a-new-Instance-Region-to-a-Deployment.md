@@ -7,6 +7,6 @@
     
     (a) Telegram: add new instance to `instance_regions` variable in cognicity-reports-telegram (or cognicity-reports-telegram-lambda) and deploy/restart.
 
-    (b) Twitter (PowerTrack): update `config.gnip.areaTags` and `config.gnip.rules` in cognicity-reports-powertrack/powertrack-config.js with new instance region, and deploy.
+    (b) Twitter (PowerTrack): update `config.gnip.areaTags` and `config.gnip.rules` in cognicity-reports-powertrack/powertrack-config.js with new instance region, and deploy. Note that for large areas, PowerTrack rules require bounding box to not be larger than 25 miles across, so the area may need to be split into multiple smaller bounding boxes.
 
 ### Front-end Web Client
