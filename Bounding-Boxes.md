@@ -1,6 +1,6 @@
 Please also refer to: https://github.com/urbanriskmap/urbanriskmap-meta/issues/7
 
-#JABODETABEK
+# JABODETABEK
 
 
 **Top Left Corner**
@@ -24,7 +24,7 @@ Latlong: 107.175, -6.733
 
 --
 
-#Surabaya
+# Surabaya
 
 **Top Left Corner**
 
@@ -47,7 +47,7 @@ Latlong: 113.0318, -7.5499
 
 --
 
-#Bandung
+# Bandung
 
 **Top Left Corner**
 
@@ -68,4 +68,21 @@ Latlong: 107.369, -7.165
 
 Latlong: 107.931, -7.165
 
+# Semarang
+
+**Top Left Corner**
+
+Latlong: 110.057, -6.72701
+
+**Top Right Corner**
+
+Latlong: 110.715, -6.72701
+
+**Bottom Left Corner**
+
+Latlong, 110.057 -7.33525
+
+**Bottom Right Corner**
+
+Latlong: 110.715 -7.33525
 --
