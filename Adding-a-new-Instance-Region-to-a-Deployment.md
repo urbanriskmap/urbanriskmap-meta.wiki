@@ -16,3 +16,5 @@
     (e) Facebook (Chatbot): update `instance_regions` variable in cognicity-reports-facebook
 
 ### Front-end Web Client
+1) Insert new instance region parameters to cognicity-cards - deployment variable file.
+2) Insert new instance region parameters to riskmap - deployment variable file
