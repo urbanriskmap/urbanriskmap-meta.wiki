@@ -1,6 +1,6 @@
 Please also refer to: https://github.com/urbanriskmap/urbanriskmap-meta/issues/7
 
-# JABODETABEK
+# JABODETABEK (JBD)
 
 
 **Top Left Corner**
@@ -68,7 +68,7 @@ Latlong: 107.369, -7.165
 
 Latlong: 107.931, -7.165
 
-# Semarang
+# Semarang (SRG)
 
 **Top Left Corner**
 
