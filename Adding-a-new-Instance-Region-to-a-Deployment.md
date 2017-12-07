@@ -1,3 +1,4 @@
+Steps to add a new Instance Region
 1) Insert new instance region parameters to cognicity-schema database table `cognicity.instance_regions`
 2) Update cognicity-server src/config.js `REGION_CODES` parameter
 3) Update bots
