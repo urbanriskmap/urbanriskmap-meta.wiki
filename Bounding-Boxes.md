@@ -1,6 +1,6 @@
 Please also refer to: https://github.com/urbanriskmap/urbanriskmap-meta/issues/7
 
-# JABODETABEK (JBD)
+# Jabodetabek (JBD)
 
 
 **Top Left Corner**
@@ -24,7 +24,7 @@ Latlong: 107.175, -6.733
 
 --
 
-# Surabaya
+# Surabaya (SBY)
 
 **Top Left Corner**
 
@@ -47,7 +47,7 @@ Latlong: 113.0318, -7.5499
 
 --
 
-# Bandung
+# Bandung (BDG)
 
 **Top Left Corner**
 
