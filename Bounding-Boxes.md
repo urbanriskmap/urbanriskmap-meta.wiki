@@ -84,5 +84,6 @@ Latlong, 110.057 -7.33525
 
 **Bottom Right Corner**
 
-Latlong: 110.715 -7.33525
+Latlong, 110.715 -7.33525
+
 --
