@@ -13,4 +13,6 @@
 
     (d) Twitter (DM Chatbot): Doesn't currently support multiple cities (hard coded for Broward, Florida)
 
+    (e) Facebook (Chatbot): update `instance_regions` variable in cognicity-reports-facebook
+
 ### Front-end Web Client
