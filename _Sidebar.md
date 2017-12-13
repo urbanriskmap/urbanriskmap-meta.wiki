@@ -11,6 +11,7 @@
 * [[v3.0 Development Overview]]
 * [[v3.0 Module List]]
 * [[v3.0 Server Endpoints & Site Map]]
+* [[Adding a new Instance Region to a Deployment]]
 
 **Data**
 * [[2017 Flood Events]]
