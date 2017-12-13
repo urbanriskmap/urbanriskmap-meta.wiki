@@ -1,7 +1,7 @@
 ## Steps to add a new Instance Region
 
 ### Database (update RDS via EC2)
-1) Insert new instance region parameters to cognicity-schema table `cognicity.instance_regions` (preferably release this as a new schema version)
+1) Insert new instance region parameters to cognicity-schema database table `cognicity.instance_regions` (preferably release this as a new schema version)
 2) Make sure that permissions of existing PROD database are correct, as per https://gist.github.com/matthewberryman/7689766b5f94a5499d8c
 3) Create an RDS snapshot
 4) Create a local database dump using pg_dump
